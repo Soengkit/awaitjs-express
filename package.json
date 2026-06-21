@@ -12,7 +12,7 @@
   "license": "Apache 2.0",
   "repository": {
     "type": "git",
-    "url": "git://github.com/vkarpov15/awaitjs-express.git"
+    "url": "git+https://github.com/vkarpov15/awaitjs-express.git"
   },
   "devDependencies": {
     "acquit": "1.0.0",
